@@ -1,4 +1,4 @@
-## Glossary of terms
+## 용어정리
 - history, histories<br/>
 ![image](https://user-images.githubusercontent.com/49009864/179517885-0174c6f4-64ea-4190-a734-f554cb396dbb.png)<br/>
 지출 혹은 수입 내역을 의미합니다. <br/>
