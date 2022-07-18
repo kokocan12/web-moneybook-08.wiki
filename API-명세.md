@@ -94,3 +94,34 @@ curl -d '{"date": "2022-07-18","category": "문화/여가","contents": "스트�
 	"type": "spend"
 }
 ```
+
+### 4. 내역 수정
+#### Request
+```sh
+curl -d '{"date": "2022-07-18","category": "문화/여가","contents": "스트리밍서비스 정기 결제","mean": "현금","type": "spend"}' \
+-H "Content-Type: application/json" \
+-X PUT "http://BASE_URL/api/histories/:id"
+```
+#### Response
+```json
+{
+        "id": "24",
+	"date": "2022-07-18",
+	"category": "문화/여가",
+	"contents": "스트리밍서비스 정기 결제",
+	"mean": "현금",
+	"type": "spend"
+}
+```
+
+### 5. 내역 삭제
+#### Request
+```sh
+curl -X DELETE "http://BASE_URL/api/histories/:id"
+```
+#### Response
+```json
+{
+        "id": "24"
+}
+```
